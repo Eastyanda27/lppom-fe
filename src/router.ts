@@ -8,6 +8,9 @@ export type Path =
   | `/admin/users`
   | `/admin/users/add`
   | `/admin/users/edit/:id`
+  | `/business-trip`
+  | `/dashboard`
+  | `/reimburse-list`
 
 export type Params = {
   '/admin/users/edit/:id': { id: string }

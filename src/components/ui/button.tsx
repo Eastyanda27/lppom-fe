@@ -14,7 +14,11 @@ const buttonVariants = cva(
     variants: {
       variant: {
         outline: "border hover:bg-neutral-4/50 active:bg-neutral-5/50",
-        dangers: "text-white bg-red-500 hover:bg-red-600 active:bg-red-700",
+        outlinegradien: [
+          "hover:bg-[linear-gradient(0deg,#ffffff33_0%,#ffffff33_100%),linear-gradient(283deg,#A31AF2_6%,#1874A5_97%)]",
+          "active:bg-[linear-gradient(0deg,#00000033_0%,#00000033_100%),linear-gradient(283deg,#A31AF2_6%,#1874A5_97%)]",
+        ].join(" "),
+        dangers: "text-white bg-red-500 h over:bg-red-600 active:bg-red-700",
         primary: "text-white bg-blue-500 hover:bg-blue-600 active:bg-blue-700",
         success: "text-white bg-green-500 hover:bg-green-600 active:bg-green-700",
         warning: "text-white bg-orange-500 hover:bg-orange-600 active:bg-orange-700",
@@ -22,7 +26,7 @@ const buttonVariants = cva(
           "text-white",
           "bg-[linear-gradient(90deg,#1874A5,#A31AF2)]",
           "hover:bg-[linear-gradient(0deg,#ffffff33_0%,#ffffff33_100%),linear-gradient(283deg,#A31AF2_6%,#1874A5_97%)]",
-         "active:bg-[linear-gradient(0deg,#00000033_0%,#00000033_100%),linear-gradient(283deg,#A31AF2_6%,#1874A5_97%)]",
+          "active:bg-[linear-gradient(0deg,#00000033_0%,#00000033_100%),linear-gradient(283deg,#A31AF2_6%,#1874A5_97%)]",
         ].join(" "),
       },
       size: {
